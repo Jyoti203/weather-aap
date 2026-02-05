@@ -1,0 +1,63 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    text-align: center;
+    width: 90%;
+    max-width: 1000px;
+}
+
+.search-box {
+    margin-bottom: 30px;
+}
+
+input {
+    padding: 10px;
+    width: 50%;
+    border-radius: 10px;
+    border: none;
+}
+
+button {
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    background: #00c6ff;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.weather-display {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.blue-square {
+    background: rgba(0,0,0,0.3);
+    padding: 20px;
+    border-radius: 20px;
+    width: 250px;
+    position: relative;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+.circle-gradient {
+    width: 60px;
+    height: 60px;
+    background: radial-gradient(circle at top left, #00c6ff, #0072ff);
+    border-radius: 50%;
+    position: absolute;
+    top: -30px;
+    left: calc(50% - 30px);
+    z-index: -1;
+}
